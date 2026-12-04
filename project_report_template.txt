@@ -1,0 +1,31 @@
+CUSTOMER CHURN ANALYSIS FOR TELECOM INDUSTRY
+
+Introduction
+Customer churn occurs when a customer stops using a telecom provider's services. High churn
+can affect revenue and increase the cost of acquiring replacement customers.
+
+Abstract
+This project analyzes customer usage, contract, service and complaint information to identify
+patterns associated with churn. A classification model is trained to estimate churn risk.
+Customers are grouped into practical segments so that the company can plan retention actions.
+
+Tools Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SQLite / SQL, Jupyter Notebook.
+
+Steps Involved
+1. Load the telecom customer dataset and inspect its structure.
+2. Clean duplicate, missing and inconsistent records.
+3. Explore churn patterns by contract, tenure, charges and support.
+4. Use SQL aggregation to summarize churn across customer groups.
+5. Train a Logistic Regression classification model.
+6. Evaluate using accuracy, precision, recall, F1-score and ROC-AUC.
+7. Explain influential features and create customer risk segments.
+8. Prepare retention recommendations based on observed patterns.
+
+Conclusion
+The project demonstrates how data analysis and machine learning can help a telecom provider
+identify customers who may be at risk of leaving. Retention actions should be selected after
+validating the findings with real customer data.
+
+Note: Replace this template's generic statements with your actual dataset, measured results,
+charts and limitations before submitting. The included sample dataset is synthetic.
